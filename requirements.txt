@@ -1,0 +1,13 @@
+pandas
+requests
+confluent-kafka
+psycopg2-binary
+Flask
+psycopg2-binary
+joblib
+scikit-learn 
+xgboost 
+psycopg2-binary
+
+
+
