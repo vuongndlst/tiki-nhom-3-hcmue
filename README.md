@@ -1,7 +1,7 @@
 # Hệ Thống Pipeline Dữ Liệu Tiki
 
 ## 1. Giới thiệu
-Hệ thống được xây dựng nhằm thu thập dữ liệu sản phẩm từ Tiki.vn, xử lý theo pipeline tự động, lưu trữ có cấu trúc trong PostgreSQL và phục vụ phân tích bằng Power BI. Toàn bộ quy trình được điều phối bởi Apache Airflow, đảm bảo tính tự động và khả năng mở rộng.
+Hệ thống được xây dựng nhằm thu thập dữ liệu sản phẩm từ Tiki.vn, xử lý theo pipeline tự động, lưu trữ có cấu trúc trong PostgreSQL và phục vụ phân tích bằng Flask. Toàn bộ quy trình được điều phối bởi Apache Airflow, đảm bảo tính tự động và khả năng mở rộng.
 
 ## 2. Cấu trúc thư mục dự án
 ```
